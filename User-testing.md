@@ -37,7 +37,7 @@ People want to zoom image :)
 - Indicate external link
 Can you share supplemental info?
 
-# MOBILE
+# iPhone 5
 
 **Popup**
 Popup v long content
