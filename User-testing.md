@@ -4,23 +4,31 @@ Overall - mobile you more likely to mainly just try to read the document, deskto
 # DESKTOP
 
 **Intro popup**
+
 A little odd to be presented with a popup first time?
+
 People want to access this overview again and cannot
+
 The animation is distracting
 - It doesn’t make sense on mobile
-Too much text and no p breaks
+
+Too much text and no p break
 Start button easy to miss - colour, position, size
 
 
 **Navigating main canvas**
+
 It’s never that clear where you are in the book
 - the page count is not shown consistently
 - Some other way to indicate size of book (thumbnails other?)
 - You might want to know how many pages in your section, get a sense for that
 - If you wanted to find a page again, some sort of thumbnail/grid/preview might help
+
 Zoom buttons appear and disappear which is odd
+
 A little difficulty in switching between zoom and drag
 - especially if not using mouse
+
 Using arrow keys you can scroll up and down, but left and right navigates to other pages
 
 **Timeline and scrubber**
